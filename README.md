@@ -84,9 +84,9 @@ El código usa `if/else`, operadores lógicos `&&` y `||`, y `template literals`
 | **B** | Cliente VIP con cupón `PROMO20` | Turno confirmado con 20% de descuento, con IVA |
 | **C** | Sin cupos disponibles (`cuposDisponiblesDia = 0`) | Turno rechazado, sin emisión de cobro |
 
-### Cómo ejecutarlo
+### ejecutar
 
-Requiere Node.js instalado.
+Requiere Node.js
 
 ```bash
 node modulo-02-motor-turnos/motor_turnos.js
