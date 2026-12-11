@@ -8,7 +8,7 @@ Acá se organizan las entregas de cada módulo en carpetas independientes, de mo
 
 | Módulo | Carpeta | Contenido |
 |---|---|---|
-| Módulo 1 | [`modulo-01-barber-rock`](modulo-01-barber-rock/) | Proyecto Integrador Módulo 1 — Barber Rock (PDF) |
+| Módulo 1 | [`modulo-01-barber-rock`](modulo-01-barber-rock/) | Proyecto Integrador Módulo 1 — Barber Rock (PDF + diagrama) |
 | Módulo 2 | [`modulo-02-motor-turnos`](modulo-02-motor-turnos/) | Motor de Datos y Decisiones para Barber Rock (JavaScript) |
 
 ## Estructura
@@ -16,7 +16,9 @@ Acá se organizan las entregas de cada módulo en carpetas independientes, de mo
 ```text
 ejerciciosfundacionpescar/
 ├── modulo-01-barber-rock/
-│   └── Proyecto Integrador Módulo 1 - Barber Rock.pdf
+│   ├── Proyecto Integrador Módulo 1 - Barber Rock.pdf
+│   ├── diagrama-proyecto-barber-rock.png
+│   └── diagrama-proyecto-barber-rock.svg
 ├── modulo-02-motor-turnos/
 │   └── motor_turnos.js
 └── README.md
@@ -27,6 +29,15 @@ ejerciciosfundacionpescar/
 `modulo-01-barber-rock/Proyecto Integrador Módulo 1 - Barber Rock.pdf`
 
 Proyecto integrador del Módulo 1, basado en el emprendimiento **Barber Rock** ("Tu estilo, tus reglas, tu actitud"). El PDF contiene la consigna y el desarrollo de la entrega.
+
+### Diagrama del proyecto
+
+El diagrama se incluye también como imagen aparte porque en el PDF no se visualiza bien:
+
+- [`diagrama-proyecto-barber-rock.png`](modulo-01-barber-rock/diagrama-proyecto-barber-rock.png)
+- [`diagrama-proyecto-barber-rock.svg`](modulo-01-barber-rock/diagrama-proyecto-barber-rock.svg) (vectorial, se puede ampliar sin perder calidad)
+
+![Diagrama del proyecto Barber Rock](modulo-01-barber-rock/diagrama-proyecto-barber-rock.png)
 
 ## Módulo 2 — Motor de Datos y Decisiones
 
